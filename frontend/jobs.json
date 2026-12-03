@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T22:54:25.323Z",
-  "count": 204,
+  "generatedAt": "2026-12-03T04:02:21.164Z",
+  "count": 205,
   "jobs": [
     {
       "company": "314e Corporation",
@@ -8,6 +8,21 @@
       "title": "Software Engineer - Python",
       "location": "Bangalore",
       "url": "https://www.instahyre.com/job-413817-software-engineer-python-at-314e-corporation-bangalore/"
+    },
+    {
+      "company": "314e Corporation",
+      "ats": "instahyre",
+      "title": "Software Engineer",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-423810-software-engineer-at-314e-corporation-bangalore/"
+    },
+    {
+      "company": "Accenture in India",
+      "ats": "jsearch",
+      "title": "Custom Software Engineer",
+      "location": "Gurugram, Haryana",
+      "url": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4496771879",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
     },
     {
       "company": "adyen",
@@ -25,11 +40,11 @@
       "url": "https://www.instahyre.com/job-448232-backend-engineer-at-aegion-ai-bangalore/"
     },
     {
-      "company": "AiSensy",
+      "company": "Aegion AI",
       "ats": "instahyre",
-      "title": "Fullstack Engineer",
+      "title": "Backend / Fullstack Engineer",
       "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-430563-fullstack-engineer-at-aisensy-bangalore/"
+      "url": "https://www.instahyre.com/job-443954-backend-fullstack-engineer-at-aegion-ai-bangalore/"
     },
     {
       "company": "amazon",
@@ -38,14 +53,6 @@
       "location": "Bengaluru, Karnataka, IND",
       "url": "https://www.amazon.jobs/en/jobs/10571784/software-development-engineer",
       "updatedAt": "October  7, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10613775/software-development-engineer",
-      "updatedAt": "November 25, 2026"
     },
     {
       "company": "amazon",
@@ -154,10 +161,26 @@
     {
       "company": "amazon",
       "ats": "amazon",
+      "title": "Software Development Engineer, ESI",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10601865/software-development-engineer-esi",
+      "updatedAt": "December  2, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
       "title": "Software Development Engineer, ASA",
       "location": "Bengaluru, Karnataka, IND",
       "url": "https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa",
       "updatedAt": "November 18, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer I",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10580013/software-development-engineer-i",
+      "updatedAt": "October 15, 2026"
     },
     {
       "company": "amazon",
@@ -174,14 +197,6 @@
       "location": "Chennai, Tamil Nadu, IND",
       "url": "https://www.amazon.jobs/en/jobs/10592055/software-development-engineer-alexa-connections",
       "updatedAt": "October 29, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer I",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10580013/software-development-engineer-i",
-      "updatedAt": "October 15, 2026"
     },
     {
       "company": "amazon",
@@ -234,6 +249,30 @@
     {
       "company": "amazon",
       "ats": "amazon",
+      "title": "Software Development Engineer, Vendor Experience",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10512590/software-development-engineer-vendor-experience",
+      "updatedAt": "August 24, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, AWS DynamoDB",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10570699/software-development-engineer-aws-dynamodb",
+      "updatedAt": "October  6, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, Amazon Books",
+      "location": "Chennai, Tamil Nadu, IND",
+      "url": "https://www.amazon.jobs/en/jobs/3193935/software-development-engineer-amazon-books",
+      "updatedAt": "March  3, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
       "title": "WiFi Software Development Engineer, eero",
       "location": "Chennai, Tamil Nadu, IND",
       "url": "https://www.amazon.jobs/en/jobs/10558339/wifi-software-development-engineer-eero",
@@ -270,30 +309,6 @@
       "location": "Chennai, Tamil Nadu, IND",
       "url": "https://www.amazon.jobs/en/jobs/10558338/wifi-software-development-engineer-eero",
       "updatedAt": "September 23, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer, Vendor Experience",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10512590/software-development-engineer-vendor-experience",
-      "updatedAt": "August 24, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer, AWS DynamoDB",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10570699/software-development-engineer-aws-dynamodb",
-      "updatedAt": "October  6, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer, Amazon Books",
-      "location": "Chennai, Tamil Nadu, IND",
-      "url": "https://www.amazon.jobs/en/jobs/3193935/software-development-engineer-amazon-books",
-      "updatedAt": "March  3, 2026"
     },
     {
       "company": "amazon",
@@ -410,14 +425,6 @@
     {
       "company": "amazon",
       "ats": "amazon",
-      "title": "Software Development Engineer, Returns and Recommerce",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10571940/software-development-engineer-returns-and-recommerce",
-      "updatedAt": "October  7, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
       "title": "Software Development Engineer, FBA Defect Prevention",
       "location": "Bengaluru, Karnataka, IND",
       "url": "https://www.amazon.jobs/en/jobs/10575325/software-development-engineer-fba-defect-prevention",
@@ -442,18 +449,42 @@
     {
       "company": "amazon",
       "ats": "amazon",
-      "title": "Software Development Engineer, Buyer Fraud Prevention",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10553122/software-development-engineer-buyer-fraud-prevention",
-      "updatedAt": "September 18, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
       "title": "Software Development Engineer, AFT External Fulfillment",
       "location": "Bengaluru, Karnataka, IND",
       "url": "https://www.amazon.jobs/en/jobs/10589205/software-development-engineer-aft-external-fulfillment",
       "updatedAt": "October 26, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, Just Walk Out",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10600480/software-development-engineer-just-walk-out",
+      "updatedAt": "December  2, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, Buyer Fraud Prevention",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10596193/software-development-engineer-buyer-fraud-prevention",
+      "updatedAt": "December  2, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, FinTech, FinTech, FinCompass",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10564097/software-development-engineer-fintech-fintech-fincompass",
+      "updatedAt": "September 29, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, Buyer Fraud Prevention",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10553122/software-development-engineer-buyer-fraud-prevention",
+      "updatedAt": "September 18, 2026"
     },
     {
       "company": "amazon",
@@ -500,14 +531,6 @@
       "ats": "amazon",
       "title": "Software Development Engineer, AFT External Fulfillment",
       "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10589203/software-development-engineer-aft-external-fulfillment",
-      "updatedAt": "October 26, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer, AFT External Fulfillment",
-      "location": "Bengaluru, Karnataka, IND",
       "url": "https://www.amazon.jobs/en/jobs/10589217/software-development-engineer-aft-external-fulfillment",
       "updatedAt": "October 26, 2026"
     },
@@ -542,14 +565,6 @@
       "location": "Bengaluru, Karnataka, IND",
       "url": "https://www.amazon.jobs/en/jobs/10432823/software-development-engineer-i-finops-fp-a",
       "updatedAt": "May 28, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer, Amazon International Seller Services",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10594150/software-development-engineer-amazon-international-seller-services",
-      "updatedAt": "November  4, 2026"
     },
     {
       "company": "amazon",
@@ -594,26 +609,18 @@
     {
       "company": "amazon",
       "ats": "amazon",
+      "title": "Software Development Engineer - Contractor, RoW SC Tech",
+      "location": "Gurugram, Haryana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech",
+      "updatedAt": "November 30, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
       "title": "Software Development Engineer - Connectivity, Emerging Device Software",
       "location": "Bengaluru, Karnataka, IND",
       "url": "https://www.amazon.jobs/en/jobs/10575929/software-development-engineer-connectivity-emerging-device-software",
       "updatedAt": "October 12, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer , AWS & Ads Performance Benchmarks",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10595059/software-development-engineer-aws-ads-performance-benchmarks",
-      "updatedAt": "November  3, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer, WW Returns and Recommerce",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10584599/software-development-engineer-ww-returns-and-recommerce",
-      "updatedAt": "October 20, 2026"
     },
     {
       "company": "amazon",
@@ -634,18 +641,18 @@
     {
       "company": "amazon",
       "ats": "amazon",
-      "title": "Software Development Engineer, Customer Experience and Business Trends",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends",
-      "updatedAt": "November 11, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
       "title": "Software Development Engineer, Last Mile Platform Services, SDE",
       "location": "Bengaluru, Karnataka, IND",
       "url": "https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde",
       "updatedAt": "November 18, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, Customer Experience and Business Trends",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends",
+      "updatedAt": "November 11, 2026"
     },
     {
       "company": "amazon",
@@ -696,12 +703,11 @@
       "updatedAt": "September 21, 2026"
     },
     {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer, Amazon Fulfillment Technology (AFT), Platform Engineering and Services",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10570197/software-development-engineer-amazon-fulfillment-technology-aft-platform-engineering-and-services",
-      "updatedAt": "October  6, 2026"
+      "company": "Anaira AI",
+      "ats": "instahyre",
+      "title": "Full-Stack Engineer",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-448983-full-stack-engineer-at-anaira-ai-bangalore/"
     },
     {
       "company": "anyscale",
@@ -826,15 +832,15 @@
       "company": "apple",
       "ats": "custom",
       "title": "Software Engineer : AI",
-      "location": "Bengaluru",
-      "url": "https://jobs.apple.com/en-in/details/200689026-0321/software-engineer-ai?team=SFTWR"
+      "location": "Hyderabad",
+      "url": "https://jobs.apple.com/en-in/details/200689026-1052/software-engineer-ai?team=SFTWR"
     },
     {
       "company": "apple",
       "ats": "custom",
       "title": "Software Engineer : AI",
-      "location": "Hyderabad",
-      "url": "https://jobs.apple.com/en-in/details/200689026-1052/software-engineer-ai?team=SFTWR"
+      "location": "Bengaluru",
+      "url": "https://jobs.apple.com/en-in/details/200689026-0321/software-engineer-ai?team=SFTWR"
     },
     {
       "company": "apple",
@@ -1005,13 +1011,6 @@
       "url": "https://jobs.apple.com/en-in/details/200659302-1052/site-reliability-engineer?team=SFTWR"
     },
     {
-      "company": "Arcana",
-      "ats": "instahyre",
-      "title": "Backend Engineer - AI",
-      "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-425908-backend-engineer-ai-at-arcana-bangalore/"
-    },
-    {
       "company": "Arista Networks",
       "ats": "instahyre",
       "title": "Software Engineer",
@@ -1056,51 +1055,29 @@
       "title": "Associate Software Engineer - Flow Development",
       "location": "Bengaluru, Karnataka",
       "url": "https://careers.arm.com/job/bengaluru/associate-software-engineer-flow-development/33099/103993764976",
-      "updatedAt": "2026-11-29T00:00:00.000Z"
+      "updatedAt": "2026-11-30T00:00:00.000Z"
     },
     {
-      "company": "BlueStone.com",
-      "ats": "instahyre",
-      "title": "Full-Stack Engineer",
-      "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-489114-full-stack-engineer-at-bluestone-bangalore/"
+      "company": "Bain & Company",
+      "ats": "jsearch",
+      "title": "Analyst - ENR (Full Stack Developer) CoE",
+      "location": "Gurugram, Haryana",
+      "url": "https://www.linkedin.com/jobs/view/4496704576",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "company": "Bluno",
       "ats": "instahyre",
-      "title": "Software Engineer",
+      "title": "SDE 1",
       "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-441519-software-engineer-at-bluno-bangalore/"
+      "url": "https://www.instahyre.com/job-462609-sde-1-at-bluno-bangalore/"
     },
     {
-      "company": "CapsLock",
-      "ats": "instahyre",
-      "title": "Software Development Engineer",
-      "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-504103-software-development-engineer-at-capslock-bangalore/"
-    },
-    {
-      "company": "CapsLock",
+      "company": "CBX1",
       "ats": "instahyre",
       "title": "Backend Developer",
       "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-447350-backend-developer-at-capslock-bangalore/"
-    },
-    {
-      "company": "commvault",
-      "ats": "greenhouse",
-      "title": "Software Engineer (Python)",
-      "location": "Bangalore, India; Hyderbad, India; Pune, India",
-      "url": "https://job-boards.greenhouse.io/commvault/jobs/5440365008",
-      "updatedAt": "2026-12-01T03:27:07-05:00"
-    },
-    {
-      "company": "ConverseHR Business Solutions",
-      "ats": "jsearch",
-      "title": "Data Software Engineer (Delhi)",
-      "location": "New Delhi, Delhi",
-      "url": "https://www.shine.com/jobs/data-software-engineer-delhi/conversehr-business-solutions/20023628",
-      "updatedAt": "2026-11-05T00:00:00.000Z"
+      "url": "https://www.instahyre.com/job-399198-backend-developer-at-cbx1-bangalore/"
     },
     {
       "company": "databricks",
@@ -1118,18 +1095,11 @@
       "url": "https://www.instahyre.com/job-462784-backend-engineer-ai-at-deepsa-ai-automation-hyderabad/"
     },
     {
-      "company": "Doqfy Internet",
+      "company": "Diagna",
       "ats": "instahyre",
-      "title": "Fullstack Developer",
+      "title": "Founding Backend Engineer",
       "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-441910-fullstack-developer-at-doqfy-internet-bangalore/"
-    },
-    {
-      "company": "Emergent",
-      "ats": "instahyre",
-      "title": "Backend Developer",
-      "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-419077-backend-developer-at-emergent-bangalore/"
+      "url": "https://www.instahyre.com/job-433446-founding-backend-engineer-at-diagna-bangalore/"
     },
     {
       "company": "endava",
@@ -1148,6 +1118,13 @@
       "updatedAt": "2026-11-19T05:12:45.344Z"
     },
     {
+      "company": "Esper",
+      "ats": "instahyre",
+      "title": "Software Engineer - AOSP",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-439171-software-engineer-aosp-at-esper-bangalore/"
+    },
+    {
       "company": "ethoslife",
       "ats": "greenhouse",
       "title": "Software Engineer, Test",
@@ -1164,6 +1141,29 @@
       "updatedAt": "2026-09-22T08:20:11.936Z"
     },
     {
+      "company": "Fleetx",
+      "ats": "instahyre",
+      "title": "Software Engineer - Backend",
+      "location": "Gurgaon",
+      "url": "https://www.instahyre.com/job-448295-software-engineer-backend-at-fleetx-gurgaon/"
+    },
+    {
+      "company": "Gartner Careers",
+      "ats": "jsearch",
+      "title": "Software Engineer (2-4 yrs in Suite CRM/ SugarCRM development)",
+      "location": "Gurugram, Haryana",
+      "url": "https://jobs.gartner.com/jobs/job/113258-software-engineer-2-4-yrs-in-suite-crm-sugarcrm-development/",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "company": "GCC India",
+      "ats": "jsearch",
+      "title": "Software Engineer - .NET Developer",
+      "location": "Hyderabad, Telangana",
+      "url": "https://careers.lplfinancial.in/in/en/job/LFMLIOINR055035EXTERNALENIN/Software-Engineer-NET-Developer",
+      "updatedAt": "2026-11-23T00:00:00.000Z"
+    },
+    {
       "company": "gitlab",
       "ats": "greenhouse",
       "title": "Intermediate Backend Engineer, India",
@@ -1178,6 +1178,13 @@
       "location": "Bangalore, India",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
       "updatedAt": "2026-11-06T15:25:07-05:00"
+    },
+    {
+      "company": "GoKiwi",
+      "ats": "instahyre",
+      "title": "iOS Developer",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-482675-ios-developer-at-gokiwi-bangalore/"
     },
     {
       "company": "GoKiwi",
@@ -1210,40 +1217,25 @@
       "updatedAt": "2026-07-27T06:58:22.493Z"
     },
     {
-      "company": "Hoomanely",
+      "company": "Infosys",
       "ats": "instahyre",
-      "title": "Fullstack Developer",
+      "title": "Software Developer",
+      "location": "Bangalore,Pune",
+      "url": "https://www.instahyre.com/job-413842-software-developer-at-infosys-4-bangalore-pune/"
+    },
+    {
+      "company": "InMobi",
+      "ats": "instahyre",
+      "title": "SDE - FE",
       "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-478984-fullstack-developer-at-hoomanely-bangalore/"
+      "url": "https://www.instahyre.com/job-514415-sde-fe-at-inmobi-bangalore/"
     },
     {
-      "company": "hp",
-      "ats": "workday",
-      "title": "Software Developer ( Java)",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Software-Developer---Java-_3170697"
-    },
-    {
-      "company": "hp",
-      "ats": "workday",
-      "title": "Cloud Software Engineer ( Microservices)",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Cloud-Software-Engineer---Microservices-_3170693-1"
-    },
-    {
-      "company": "Ixly Technologies",
+      "company": "KnowDis AI",
       "ats": "instahyre",
-      "title": ".NET Fullstack Developer",
-      "location": "Bangalore,Chennai,Pune",
-      "url": "https://www.instahyre.com/job-471106-dot-net-fullstack-developer-at-ixly-technologies-bangalore-chennai-pune/"
-    },
-    {
-      "company": "Journey Consulting Group",
-      "ats": "jsearch",
-      "title": "Graphic And Software Developer",
-      "location": "New Delhi, Delhi",
-      "url": "https://www.shine.com/jobs/graphic-and-software-developer/journey-consulting-group/20078635",
-      "updatedAt": "2026-11-13T00:00:00.000Z"
+      "title": "Full Stack Engineer",
+      "location": "Bangalore,Delhi",
+      "url": "https://www.instahyre.com/job-421563-full-stack-engineer-at-knowdis-ai-bangalore-delhi/"
     },
     {
       "company": "Knowl",
@@ -1275,56 +1267,18 @@
       "updatedAt": "2023-09-08T10:45:41.987Z"
     },
     {
-      "company": "micron",
-      "ats": "workday",
-      "title": "Software Engineer - IT Enterprise Applications",
-      "location": "Hyderabad - Phoenix Aquila, India",
-      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Hyderabad---Phoenix-Aquila-India/Software-Engineer---IT-Enterprise-Applications_JR112270"
-    },
-    {
-      "company": "microsoft",
-      "ats": "pcsx",
-      "title": "Software Engineer",
-      "location": "India, Karnataka, Bangalore",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393556913319",
-      "updatedAt": "1970-01-21T18:49:26.092Z"
-    },
-    {
-      "company": "microsoft",
-      "ats": "pcsx",
-      "title": "Software Engineer",
-      "location": "India, Telangana, Hyderabad",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557050960",
-      "updatedAt": "1970-01-21T18:16:18.550Z"
-    },
-    {
-      "company": "NovaSignal",
+      "company": "MyNaksh",
       "ats": "instahyre",
-      "title": "Full Stack Developer",
-      "location": "Bangalore,Work From Home",
-      "url": "https://www.instahyre.com/job-91666-full-stack-developer-at-novasignal-bangalore-work-from-home/"
-    },
-    {
-      "company": "Pegasystems",
-      "ats": "jsearch",
-      "title": "Software Engineer, GenAI Engineering (AI/ML)",
-      "location": "Hyderabad, Telangana",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-genai-engineering-ai-ml-at-pegasystems-4494554470",
-      "updatedAt": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "company": "Piramal Finance Limited",
-      "ats": "instahyre",
-      "title": "SDE 1",
+      "title": "Frontend Engineer",
       "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-504153-sde-1-at-piramal-finance-limited-bangalore/"
+      "url": "https://www.instahyre.com/job-444271-frontend-engineer-at-mynaksh-bangalore/"
     },
     {
-      "company": "RapidClaims",
+      "company": "PineGap.ai",
       "ats": "instahyre",
-      "title": "Fullstack Engineer",
+      "title": "Backend Engineer",
       "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-462785-fullstack-engineer-at-rapidclaims-bangalore/"
+      "url": "https://www.instahyre.com/job-423109-backend-engineer-at-pinegap-bangalore/"
     },
     {
       "company": "rubrik",
@@ -1375,6 +1329,21 @@
       "updatedAt": "2026-11-23T06:52:12.027Z"
     },
     {
+      "company": "Shoppingate",
+      "ats": "instahyre",
+      "title": "Backend Developer - Node.js",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-439643-backend-developer-node-js-at-shoppingate-bangalore/"
+    },
+    {
+      "company": "Siemens Healthineers",
+      "ats": "jsearch",
+      "title": "AI/ML Software Engineer",
+      "location": "Bengaluru, Karnataka",
+      "url": "https://careers.siemens-healthineers.com/global/en/job/P-101516/AI-ML-Software-Engineer",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
       "company": "smartsheet",
       "ats": "greenhouse",
       "title": "AI ML Ops Software Engineer (Bangalore Hybrid)",
@@ -1401,9 +1370,24 @@
     {
       "company": "Snapdeal",
       "ats": "instahyre",
-      "title": "Software Engineer - Frontend",
+      "title": "Software Engineer",
       "location": "Gurgaon",
-      "url": "https://www.instahyre.com/job-478943-software-engineer-frontend-at-snapdeal-2-gurgaon/"
+      "url": "https://www.instahyre.com/job-478942-software-engineer-at-snapdeal-2-gurgaon/"
+    },
+    {
+      "company": "Snapmint",
+      "ats": "instahyre",
+      "title": "Full Stack Developer",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-462826-full-stack-developer-at-snapmint-bangalore/"
+    },
+    {
+      "company": "Source-Right",
+      "ats": "jsearch",
+      "title": "Software Engineer (CE30SI RM 4632)",
+      "location": "Hyderabad, Telangana",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-ce30si-rm-4632-at-source-right-4496738288",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
     },
     {
       "company": "StockX",
@@ -1452,6 +1436,20 @@
       "url": "https://www.instahyre.com/job-433076-site-reliability-engineering-2-at-super-bangalore/"
     },
     {
+      "company": "Swiggy",
+      "ats": "instahyre",
+      "title": "Android Developer",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-441586-android-developer-at-swiggy-bangalore/"
+    },
+    {
+      "company": "Swiggy",
+      "ats": "instahyre",
+      "title": "Software Engineer 1",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-482633-software-engineer-1-at-swiggy-bangalore/"
+    },
+    {
       "company": "Synapsewave Innovations",
       "ats": "instahyre",
       "title": "Software Developer (C++)",
@@ -1459,11 +1457,34 @@
       "url": "https://www.instahyre.com/job-470138-software-developer-c-plus-plus-at-synapsewave-innovations-bangalore/"
     },
     {
+      "company": "Talent et au-dela",
+      "ats": "jsearch",
+      "title": "Software Engineer – Java Full Stack",
+      "location": "Hyderabad, Telangana",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-java-full-stack-at-talent-et-au-dela-4497657109",
+      "updatedAt": "2026-12-02T13:00:00.000Z"
+    },
+    {
       "company": "Tradl AI",
       "ats": "instahyre",
       "title": "Backend Developer",
       "location": "Bangalore",
       "url": "https://www.instahyre.com/job-425620-backend-developer-at-tradl-ai-bangalore/"
+    },
+    {
+      "company": "Triangle",
+      "ats": "jsearch",
+      "title": "Software Engineer - Full Stack",
+      "location": "Noida, Uttar Pradesh",
+      "url": "https://www.iitjobs.com/job/software-engineer-full-stack-noida-uttar-pradesh-india-651782",
+      "updatedAt": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "company": "Tricog",
+      "ats": "instahyre",
+      "title": "Fullstack Engineer",
+      "location": "Bangalore",
+      "url": "https://www.instahyre.com/job-447718-fullstack-engineer-at-tricog-bangalore/"
     },
     {
       "company": "truveta",
@@ -1522,11 +1543,11 @@
       "updatedAt": "2018-06-28T13:11:04.000Z"
     },
     {
-      "company": "Upswing Financial Technologies",
+      "company": "Valo",
       "ats": "instahyre",
-      "title": "SDE - Frontend",
-      "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-499879-sde-frontend-at-upswing-financial-technologies-bangalore/"
+      "title": "Founding Mobile Engineer",
+      "location": "Gurgaon",
+      "url": "https://www.instahyre.com/job-499936-founding-mobile-engineer-at-valo-gurgaon/"
     },
     {
       "company": "WizCommerce",
@@ -1534,20 +1555,6 @@
       "title": "Backend Engineer",
       "location": "Bangalore",
       "url": "https://www.instahyre.com/job-446904-backend-engineer-at-wizcommerce-2-bangalore/"
-    },
-    {
-      "company": "Zenda",
-      "ats": "instahyre",
-      "title": "Junior Full-Stack Developer",
-      "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-495868-junior-full-stack-developer-at-zenda-bangalore/"
-    },
-    {
-      "company": "Zepto",
-      "ats": "instahyre",
-      "title": "Backend Engineer - Golang",
-      "location": "Bangalore",
-      "url": "https://www.instahyre.com/job-447960-backend-engineer-golang-at-zepto-bangalore/"
     },
     {
       "company": "zscaler",
