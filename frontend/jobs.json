@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T21:07:55.808Z",
-  "count": 158,
+  "generatedAt": "2026-12-12T19:53:25.190Z",
+  "count": 164,
   "jobs": [
     {
       "company": "amazon",
@@ -959,28 +959,12 @@
       "updatedAt": "2026-11-19T05:12:45.344Z"
     },
     {
-      "company": "Exact IT Solutions",
-      "ats": "jsearch",
-      "title": "Software Engineer - Trainee",
-      "location": "Delhi, India",
-      "url": "https://in.indeed.com/viewjob?jk=75a0275d567ddb76",
-      "updatedAt": null
-    },
-    {
       "company": "extremenetworks",
       "ats": "lever",
       "title": "Full-Stack Software Engineer – GoLang- Flutter-UI  --10532",
       "location": "Bangalore",
       "url": "https://jobs.lever.co/extremenetworks/31c2e5ec-febe-4123-a96b-b2013f0f51ea",
       "updatedAt": "2026-09-22T08:20:11.936Z"
-    },
-    {
-      "company": "Gartner Careers",
-      "ats": "jsearch",
-      "title": "Software Engineer -React JS and AWS",
-      "location": "Gurugram, Haryana",
-      "url": "https://jobs.gartner.com/jobs/job/115764-software-engineer-react-js-and-aws/",
-      "updatedAt": "2026-12-11T00:00:00.000Z"
     },
     {
       "company": "gitlab",
@@ -1023,6 +1007,30 @@
       "updatedAt": "2023-09-08T10:45:41.987Z"
     },
     {
+      "company": "microsoft",
+      "ats": "pcsx",
+      "title": "Software Engineer",
+      "location": "India, Karnataka, Bangalore",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557051010",
+      "updatedAt": "1970-01-21T19:05:32.323Z"
+    },
+    {
+      "company": "microsoft",
+      "ats": "pcsx",
+      "title": "Software Engineer",
+      "location": "India, Karnataka, Bangalore",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556913319",
+      "updatedAt": "1970-01-21T19:09:35.249Z"
+    },
+    {
+      "company": "microsoft",
+      "ats": "pcsx",
+      "title": "Software Engineer",
+      "location": "India, Telangana, Hyderabad",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556978214",
+      "updatedAt": "1970-01-21T19:08:12.619Z"
+    },
+    {
       "company": "Millennium",
       "ats": "jsearch",
       "title": "Software Engineer, Post-Trade Platform (Java/Angular)",
@@ -1031,12 +1039,36 @@
       "updatedAt": "2026-12-10T00:00:00.000Z"
     },
     {
+      "company": "NetApp",
+      "ats": "jsearch",
+      "title": "Software Engineer",
+      "location": "Bengaluru, Karnataka",
+      "url": "https://careers.netapp.com/job/bengaluru/software-engineer/27600/104336940912",
+      "updatedAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
       "company": "Oracle",
       "ats": "jsearch",
       "title": "Software Engineer, Platform",
       "location": "Noida, Uttar Pradesh",
       "url": "https://in.linkedin.com/jobs/view/software-engineer-platform-at-oracle-4497968231",
       "updatedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "company": "Pagaar India",
+      "ats": "jsearch",
+      "title": "Software Developer Fresher Jobs in Delhi & Noida | Salary ₹25,000–₹45,000 | Day Shift",
+      "location": "Noida, Uttar Pradesh",
+      "url": "https://www.jobleads.com/in/job/software-developer-fresher-jobs-in-delhi-noida-salary-rs25-000-rs45-000-day-shift--dadri--delhi--eb3d2b5c5d79a7d2d5cebd5ab289228dd",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "company": "Recrew AI",
+      "ats": "jsearch",
+      "title": "SDE ll- Mobile Engineer",
+      "location": "New Delhi, Delhi",
+      "url": "https://in.linkedin.com/jobs/view/sde-ll-mobile-engineer-at-recrew-ai-4499243080",
+      "updatedAt": "2026-12-07T00:00:00.000Z"
     },
     {
       "company": "rubrik",
@@ -1077,6 +1109,14 @@
       "location": "Gurgaon, India",
       "url": "https://job-boards.greenhouse.io/saucelabs/jobs/8402700",
       "updatedAt": "2026-12-08T06:20:17-05:00"
+    },
+    {
+      "company": "Siemens",
+      "ats": "jsearch",
+      "title": "AI/ML Software Engineer",
+      "location": "Noida, Uttar Pradesh",
+      "url": "https://apna.co/job/noida/software-engineer-ai-ml-1227016087",
+      "updatedAt": "2026-12-08T00:00:00.000Z"
     },
     {
       "company": "Siemens Healthineers",
@@ -1151,6 +1191,22 @@
       "updatedAt": "2026-11-19T12:10:06-05:00"
     },
     {
+      "company": "Tachyon Technologies",
+      "ats": "jsearch",
+      "title": "Observability Software Engineer – Logging Platform",
+      "location": "Hyderabad, India",
+      "url": "https://in.linkedin.com/jobs/view/observability-software-engineer-%E2%80%93-logging-platform-at-tachyon-technologies-4498721317",
+      "updatedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "company": "TBM Technologies Pvt. Ltd.",
+      "ats": "jsearch",
+      "title": "Urgent Opening for Python Software Engineer",
+      "location": "Delhi, India",
+      "url": "https://in.indeed.com/viewjob?jk=5f82385de0306541",
+      "updatedAt": null
+    },
+    {
       "company": "truveta",
       "ats": "greenhouse",
       "title": "Software Engineer - Backend Services",
@@ -1205,14 +1261,6 @@
       "location": "Bengaluru, in",
       "url": "https://api.smartrecruiters.com/v1/companies/unacademy/postings/743999672726735",
       "updatedAt": "2018-06-28T13:11:04.000Z"
-    },
-    {
-      "company": "Warner Music Group",
-      "ats": "jsearch",
-      "title": "Software Engineer, Financial Operations Engineering",
-      "location": "Bengaluru, Karnataka",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-financial-operations-engineering-at-warner-music-group-4501066886",
-      "updatedAt": "2026-12-11T01:00:00.000Z"
     },
     {
       "company": "zscaler",
