@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T12:52:06.908Z",
-  "count": 171,
+  "generatedAt": "2026-12-30T12:01:47.532Z",
+  "count": 175,
   "jobs": [
     {
       "company": "Accenture in India",
@@ -8,15 +8,15 @@
       "title": "Custom Software Engineer",
       "location": "Bengaluru, Karnataka",
       "url": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4506827370",
-      "updatedAt": "2026-12-28T16:00:00.000Z"
+      "updatedAt": "2026-12-28T00:00:00.000Z"
     },
     {
-      "company": "Adobe Systems India Pvt Ltd",
+      "company": "Alignerr",
       "ats": "jsearch",
-      "title": "Java Software Engineer",
-      "location": "Noida, Uttar Pradesh",
-      "url": "https://apna.co/job/noida/computer-scientist-i-java-1815713029",
-      "updatedAt": "2026-12-26T00:00:00.000Z"
+      "title": "Software Engineer – AI Coding Project (Remote Contract)",
+      "location": "Bengaluru, India",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-%E2%80%93-ai-coding-project-remote-contract-at-alignerr-4507305272",
+      "updatedAt": "2026-12-29T22:00:00.000Z"
     },
     {
       "company": "amazon",
@@ -93,6 +93,22 @@
     {
       "company": "amazon",
       "ats": "amazon",
+      "title": "Software Development Engineer, ASA",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa",
+      "updatedAt": "November 18, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, ESI",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10632080/software-development-engineer-esi",
+      "updatedAt": "December 22, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
       "title": "Software Development Engineer, ESI",
       "location": "Hyderabad, Telangana, IND",
       "url": "https://www.amazon.jobs/en/jobs/10632079/software-development-engineer-esi",
@@ -113,22 +129,6 @@
       "location": "Bengaluru, Karnataka, IND",
       "url": "https://www.amazon.jobs/en/jobs/10572015/software-development-engineer-amazon",
       "updatedAt": "October  7, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer, ASA",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa",
-      "updatedAt": "November 18, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer, ESI",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10632080/software-development-engineer-esi",
-      "updatedAt": "December 22, 2026"
     },
     {
       "company": "amazon",
@@ -269,14 +269,6 @@
     {
       "company": "amazon",
       "ats": "amazon",
-      "title": "Software Development Engineer, WW Services Tech",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10557470/software-development-engineer-ww-services-tech",
-      "updatedAt": "September 23, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
       "title": "Software Development Engineer, Amazon Business India",
       "location": "Bengaluru, Karnataka, IND",
       "url": "https://www.amazon.jobs/en/jobs/10605712/software-development-engineer-amazon-business-india",
@@ -341,30 +333,6 @@
     {
       "company": "amazon",
       "ats": "amazon",
-      "title": "Software Development Engineer, Alexa Kids Experience",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience",
-      "updatedAt": "December 22, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer, Alexa Connectivity Devices",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices",
-      "updatedAt": "November  4, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer, FinTech General Ledger",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10618395/software-development-engineer-fintech-general-ledger",
-      "updatedAt": "December  1, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
       "title": "Software Development Engineer, AFT External Fulfillment",
       "location": "Bengaluru, Karnataka, IND",
       "url": "https://www.amazon.jobs/en/jobs/10589205/software-development-engineer-aft-external-fulfillment",
@@ -409,6 +377,38 @@
       "location": "Hyderabad, Telangana, IND",
       "url": "https://www.amazon.jobs/en/jobs/10586124/software-development-engineer-ship-with-amazon",
       "updatedAt": "October 22, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, Ship With Amazon",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon",
+      "updatedAt": "December 30, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, Alexa Kids Experience",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10635427/software-development-engineer-alexa-kids-experience",
+      "updatedAt": "December 22, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, Alexa Connectivity Devices",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10596459/software-development-engineer-alexa-connectivity-devices",
+      "updatedAt": "November  4, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, FinTech General Ledger",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10618395/software-development-engineer-fintech-general-ledger",
+      "updatedAt": "December  1, 2026"
     },
     {
       "company": "amazon",
@@ -469,22 +469,6 @@
     {
       "company": "amazon",
       "ats": "amazon",
-      "title": "Software Development Engineer, Amazon Time & Pay Innovation",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10427781/software-development-engineer-amazon-time-pay-innovation",
-      "updatedAt": "May 22, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
-      "title": "Software Development Engineer, Your Orders & Federation Platform",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10581433/software-development-engineer-your-orders-federation-platform",
-      "updatedAt": "October 16, 2026"
-    },
-    {
-      "company": "amazon",
-      "ats": "amazon",
       "title": "Software Development Engineer, Prime Video - Linear Experience",
       "location": "Bengaluru, Karnataka, IND",
       "url": "https://www.amazon.jobs/en/jobs/10618709/software-development-engineer-prime-video-linear-experience",
@@ -497,6 +481,22 @@
       "location": "Gurugram, Haryana, IND",
       "url": "https://www.amazon.jobs/en/jobs/10616535/software-development-engineer-contractor-row-sc-tech",
       "updatedAt": "November 30, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, Amazon Time & Pay Innovation",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10427781/software-development-engineer-amazon-time-pay-innovation",
+      "updatedAt": "May 22, 2026"
+    },
+    {
+      "company": "amazon",
+      "ats": "amazon",
+      "title": "Software Development Engineer, Your Orders & Federation Platform",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10581433/software-development-engineer-your-orders-federation-platform",
+      "updatedAt": "October 16, 2026"
     },
     {
       "company": "amazon",
@@ -972,20 +972,20 @@
       "updatedAt": "2026-10-27T06:22:49.204Z"
     },
     {
-      "company": "ARM",
+      "company": "Avoca",
       "ats": "jsearch",
-      "title": "Associate Software Engineer - Flow Development",
+      "title": "Software Engineer (Product)",
       "location": "Bengaluru, Karnataka",
-      "url": "https://careers.arm.com/job/bengaluru/associate-software-engineer-flow-development/33099/103993764976",
-      "updatedAt": "2026-11-29T00:00:00.000Z"
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-product-at-avoca-4465916905",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
     },
     {
-      "company": "Atlys",
+      "company": "BEMI PRIME",
       "ats": "jsearch",
-      "title": "Backend Engineer AI",
+      "title": "Junior Backend Engineer",
       "location": "New Delhi, Delhi",
-      "url": "https://in.linkedin.com/jobs/view/backend-engineer-ai-at-atlys-4497396681",
-      "updatedAt": "2026-12-04T00:00:00.000Z"
+      "url": "https://in.linkedin.com/jobs/view/junior-backend-engineer-at-bemi-prime-4505570059",
+      "updatedAt": "2026-12-28T00:00:00.000Z"
     },
     {
       "company": "Cisco",
@@ -1024,16 +1024,16 @@
       "ats": "greenhouse",
       "title": "Software Engineer, Test",
       "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8992201002",
-      "updatedAt": "2026-12-23T06:13:36-05:00"
+      "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8520215002",
+      "updatedAt": "2026-12-24T05:19:32-05:00"
     },
     {
       "company": "ethoslife",
       "ats": "greenhouse",
       "title": "Software Engineer, Test",
       "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8520215002",
-      "updatedAt": "2026-12-24T05:19:32-05:00"
+      "url": "https://job-boards.greenhouse.io/ethoslife/jobs/8992201002",
+      "updatedAt": "2026-12-23T06:13:36-05:00"
     },
     {
       "company": "extremenetworks",
@@ -1042,6 +1042,22 @@
       "location": "Bangalore",
       "url": "https://jobs.lever.co/extremenetworks/31c2e5ec-febe-4123-a96b-b2013f0f51ea",
       "updatedAt": "2026-09-22T08:20:11.936Z"
+    },
+    {
+      "company": "Flexiple",
+      "ats": "jsearch",
+      "title": "Software Engineer (Full Stack)",
+      "location": "Noida, Uttar Pradesh",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-full-stack-at-flexiple-4506360636",
+      "updatedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "company": "Gitforce",
+      "ats": "jsearch",
+      "title": "Software Engineer - 1 (Software Builder)",
+      "location": "Hyderabad, Telangana",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-1-software-builder-at-gitforce-4505009398",
+      "updatedAt": "2026-12-28T00:00:00.000Z"
     },
     {
       "company": "gitlab",
@@ -1068,22 +1084,6 @@
       "updatedAt": "2026-07-27T06:58:22.493Z"
     },
     {
-      "company": "Insight Global",
-      "ats": "jsearch",
-      "title": "Java Backend Engineer",
-      "location": "Hyderabad, Telangana",
-      "url": "https://in.linkedin.com/jobs/view/java-backend-engineer-at-insight-global-4506820113",
-      "updatedAt": "2026-12-28T13:00:00.000Z"
-    },
-    {
-      "company": "Intelacia",
-      "ats": "jsearch",
-      "title": "Full Stack Software Developer (IP Tools Development)",
-      "location": "Gurugram, Haryana",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-software-developer-ip-tools-development-at-intelacia-4437595010",
-      "updatedAt": "2026-08-01T00:00:00.000Z"
-    },
-    {
       "company": "jfrog",
       "ats": "greenhouse",
       "title": "Full Stack Engineer",
@@ -1092,12 +1092,12 @@
       "updatedAt": "2026-12-15T07:02:54-05:00"
     },
     {
-      "company": "Joota.com",
+      "company": "Kite",
       "ats": "jsearch",
-      "title": "Chief Software Engineer",
-      "location": "New Delhi, Delhi",
-      "url": "https://in.linkedin.com/jobs/view/chief-software-engineer-at-joota-com-4505070445",
-      "updatedAt": "2026-12-29T09:00:00.000Z"
+      "title": "Software Developer - Backend",
+      "location": "Gurugram, Haryana",
+      "url": "https://in.linkedin.com/jobs/view/software-developer-backend-at-kite-4437494138",
+      "updatedAt": "2026-08-02T00:00:00.000Z"
     },
     {
       "company": "Mak Infotech",
@@ -1116,6 +1116,38 @@
       "updatedAt": "2023-09-08T10:45:41.987Z"
     },
     {
+      "company": "microsoft",
+      "ats": "pcsx",
+      "title": "Software Engineer",
+      "location": "India, Telangana, Hyderabad",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557136868",
+      "updatedAt": "1970-01-21T19:36:52.271Z"
+    },
+    {
+      "company": "microsoft",
+      "ats": "pcsx",
+      "title": "Software Engineer",
+      "location": "India, Telangana, Hyderabad",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393556978214",
+      "updatedAt": "1970-01-21T19:08:12.619Z"
+    },
+    {
+      "company": "microsoft",
+      "ats": "pcsx",
+      "title": "Software Engineer",
+      "location": "India, Telangana, Hyderabad",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557043583",
+      "updatedAt": "1970-01-21T19:25:18.061Z"
+    },
+    {
+      "company": "microsoft",
+      "ats": "pcsx",
+      "title": "Software Engineer",
+      "location": "India, Telangana, Hyderabad",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557050960",
+      "updatedAt": "1970-01-21T19:28:11.433Z"
+    },
+    {
       "company": "MPC Solution",
       "ats": "jsearch",
       "title": "Walk In Software Engineer And Developer Programmer Bengaluru (India)",
@@ -1130,6 +1162,22 @@
       "location": "Bengaluru, Karnataka",
       "url": "https://careers.netapp.com/job/bengaluru/software-engineer-go-kubernetes-cloud/27600/103547520832",
       "updatedAt": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "company": "Orange Business",
+      "ats": "jsearch",
+      "title": "Software Engineer",
+      "location": "Gurugram, Haryana",
+      "url": "https://orange.jobs/fr/fr/job/ICM-589427/Software-Engineer",
+      "updatedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "company": "PWORLD Jobs & Education",
+      "ats": "jsearch",
+      "title": "Backend Software Engineer (Platform APIs)",
+      "location": "New Delhi, Delhi",
+      "url": "https://in.linkedin.com/jobs/view/backend-software-engineer-platform-apis-at-pworld-jobs-education-4487503736",
+      "updatedAt": "2026-11-30T00:00:00.000Z"
     },
     {
       "company": "Recrew AI",
@@ -1188,14 +1236,6 @@
       "updatedAt": "2026-12-21T04:38:58-05:00"
     },
     {
-      "company": "Siemens Healthineers",
-      "ats": "jsearch",
-      "title": "Software Developer - C#",
-      "location": "Bengaluru, Karnataka",
-      "url": "https://careers.siemens-healthineers.com/global/en/job/P-101555/Software-Developer-C",
-      "updatedAt": "2026-12-19T00:00:00.000Z"
-    },
-    {
       "company": "smartsheet",
       "ats": "greenhouse",
       "title": "AI ML Ops Software Engineer (Bangalore Hybrid)",
@@ -1236,12 +1276,12 @@
       "updatedAt": "2026-12-15T17:30:21-05:00"
     },
     {
-      "company": "TGH Software Solutions",
+      "company": "Tarlton.io",
       "ats": "jsearch",
-      "title": "Associate Software Developer (Fresher)",
-      "location": "Hyderabad, Telangana",
-      "url": "https://www.shine.com/jobs/associate-software-developer-fresher/tgh-software-solutions/20101248",
-      "updatedAt": "2026-11-20T03:39:24.000Z"
+      "title": "Next JS / Typescript Full Stack Engineer",
+      "location": "Delhi, India",
+      "url": "https://in.linkedin.com/jobs/view/next-js-typescript-full-stack-engineer-at-tarlton-io-4506635277",
+      "updatedAt": "2026-12-27T00:00:00.000Z"
     },
     {
       "company": "Thermo Fisher Scientific",
@@ -1306,14 +1346,6 @@
       "location": "Bengaluru, in",
       "url": "https://api.smartrecruiters.com/v1/companies/unacademy/postings/743999672726735",
       "updatedAt": "2018-06-28T13:11:04.000Z"
-    },
-    {
-      "company": "Zones India",
-      "ats": "jsearch",
-      "title": "AI Product Engineer (AI-enabled full-stack engineer)",
-      "location": "Bengaluru, Karnataka",
-      "url": "https://in.linkedin.com/jobs/view/ai-product-engineer-ai-enabled-full-stack-engineer-at-zones-india-4507011570",
-      "updatedAt": "2026-12-29T06:00:00.000Z"
     },
     {
       "company": "zscaler",
